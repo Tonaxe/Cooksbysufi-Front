@@ -1,0 +1,22 @@
+.products-preview__grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.products-preview__cta {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+@media (min-width: 700px) {
+  .products-preview__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .products-preview__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

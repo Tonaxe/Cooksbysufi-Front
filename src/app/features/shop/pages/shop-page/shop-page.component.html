@@ -1,0 +1,17 @@
+<section class="shop section">
+  <div class="container">
+    <div class="shop__intro surface">
+      <app-section-title
+        eyebrow="Tienda"
+        title="Catálogo base"
+        subtitle="Esto sigue siendo placeholder. La arquitectura ya queda lista para conectar productos reales, stock, checkout y pasarela de pago."
+      />
+    </div>
+
+    <div class="shop__grid">
+      @for (product of products; track product.id) {
+        <app-product-card [product]="product" />
+      }
+    </div>
+  </div>
+</section>

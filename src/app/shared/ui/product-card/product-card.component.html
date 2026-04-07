@@ -1,0 +1,17 @@
+<article class="product-card surface">
+  <div class="product-card__media">
+    {{ product.title.slice(0, 2).toUpperCase() }}
+  </div>
+
+  @if (product.tag) {
+    <span class="product-card__tag">{{ product.tag }}</span>
+  }
+
+  <h3>{{ product.title }}</h3>
+  <p>{{ product.description }}</p>
+
+  <div class="product-card__footer">
+    <strong>{{ product.price }} €</strong>
+    <app-button label="Próximamente" variant="secondary" />
+  </div>
+</article>

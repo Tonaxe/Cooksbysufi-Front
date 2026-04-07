@@ -1,0 +1,19 @@
+<section class="products-preview section">
+  <div class="container">
+    <app-section-title
+      eyebrow="Productos"
+      title="Una preview clara, sin inventar complejidad"
+      subtitle="Aquí solo enseñas intención de compra. Catálogo real, carrito y pagos van en la siguiente fase."
+    />
+
+    <div class="products-preview__grid">
+      @for (product of previewProducts; track product.id) {
+        <app-product-card [product]="product" />
+      }
+    </div>
+
+    <div class="products-preview__cta">
+      <app-button label="Ver toda la tienda" [routerLink]="'/shop'" />
+    </div>
+  </div>
+</section>

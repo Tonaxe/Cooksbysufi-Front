@@ -1,0 +1,13 @@
+@if (routerLink) {
+  <a [routerLink]="routerLink" [class]="className">
+    <span>{{ label }}</span>
+  </a>
+} @else if (href) {
+  <a [href]="href" [target]="target" [attr.rel]="rel" [class]="className">
+    <span>{{ label }}</span>
+  </a>
+} @else {
+  <button [type]="type" [class]="className">
+    <span>{{ label }}</span>
+  </button>
+}
